@@ -1,22 +1,22 @@
-// sw.js - Service Worker para DYD Nails
+// sw.js - Service Worker para Daylin nails designer 
 
-const CACHE_NAME = 'dyd-nails-v1';
+const CACHE_NAME = 'daylin-nails-designer--v1';
 const urlsToCache = [
-  '/dyd-nails/',
-  '/dyd-nails/index.html',
-  '/dyd-nails/admin.html',
-  '/dyd-nails/admin-login.html',
-  '/dyd-nails/setup-wizard.html',
-  '/dyd-nails/editar-negocio.html',
-  '/dyd-nails/manifest.json',
-  '/dyd-nails/icons/icon-72x72.png',
-  '/dyd-nails/icons/icon-96x96.png',
-  '/dyd-nails/icons/icon-128x128.png',
-  '/dyd-nails/icons/icon-144x144.png',
-  '/dyd-nails/icons/icon-152x152.png',
-  '/dyd-nails/icons/icon-192x192.png',
-  '/dyd-nails/icons/icon-384x384.png',
-  '/dyd-nails/icons/icon-512x512.png'
+  '/daylin-nails-designer-/',
+  '/daylin-nails-designer-/index.html',
+  '/daylin-nails-designer-/admin.html',
+  '/daylin-nails-designer-/admin-login.html',
+  '/daylin-nails-designer-/setup-wizard.html',
+  '/daylin-nails-designer-/editar-negocio.html',
+  '/daylin-nails-designer-/manifest.json',
+  '/daylin-nails-designer-/icons/icon-72x72.png',
+  '/daylin-nails-designer-/icons/icon-96x96.png',
+  '/daylin-nails-designer-/icons/icon-128x128.png',
+  '/daylin-nails-designer-/icons/icon-144x144.png',
+  '/daylin-nails-designer-/icons/icon-152x152.png',
+  '/daylin-nails-designer-/icons/icon-192x192.png',
+  '/daylin-nails-designer-/icons/icon-384x384.png',
+  '/daylin-nails-designer-/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/dyd-nails/icons/icon-192x192.png');
+            return caches.match('/daylin-nails-designer-/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para DYD Nails');
+console.log('✅ Service Worker configurado para Daylin nails designer ');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);

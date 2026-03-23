@@ -1,20 +1,20 @@
 {
-  "name": "DYD Nails",
-  "short_name": "DYD",
+  "name": "Daylin nails designer ",
+  "short_name": "Daylin",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/dyd-nails/",
-  "scope": "/dyd-nails/",
+  "start_url": "/daylin-nails-designer-/",
+  "scope": "/daylin-nails-designer-/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/dyd-nails/icons/icon-192x192.png",
+      "src": "/daylin-nails-designer-/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/dyd-nails/icons/icon-512x512.png",
+      "src": "/daylin-nails-designer-/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

@@ -1,12 +1,12 @@
 // utils/config-negocio.js - VERSIÓN MULTI-TENANT CORREGIDA
-// CLIENTE: DYD Nails
+// CLIENTE: Daylin nails designer 
 
 console.log('🏢 config-negocio.js cargado');
 
 // ============================================
 // 🔥 CONFIGURACIÓN POR CLIENTE - ¡LO ÚNICO QUE CAMBIA!
 // ============================================
-const NEGOCIO_ID_POR_DEFECTO = 'a2db5a3a-26da-4526-81b7-5b00914ddf3f'; // ID de DYD Nails
+const NEGOCIO_ID_POR_DEFECTO = 'ff48bd0b-f107-4dbd-8713-d72d28cf73a7'; // ID de Daylin nails designer 
 
 // Hacer accesible globalmente
 window.NEGOCIO_ID_POR_DEFECTO = NEGOCIO_ID_POR_DEFECTO;
@@ -116,7 +116,7 @@ window.cargarConfiguracionNegocio = async function(forceRefresh = false) {
  */
 window.getNombreNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.nombre || 'DYD Nails';
+    return config?.nombre || 'Daylin nails designer ';
 };
 
 /**
@@ -124,7 +124,7 @@ window.getNombreNegocio = async function() {
  */
 window.getTelefonoDuenno = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.telefono || '51565954';
+    return config?.telefono || '53821022';
 };
 
 /**
@@ -132,7 +132,7 @@ window.getTelefonoDuenno = async function() {
  */
 window.getEmailNegocio = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.email || 'dayerodriguez39@gmail.com';
+    return config?.email || 'daylin9105@gmail.com ';
 };
 
 /**
@@ -164,7 +164,7 @@ window.getHorarioAtencion = async function() {
  */
 window.getMensajeBienvenida = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.mensaje_bienvenida || '¡Bienvenida a DYD Nails!';
+    return config?.mensaje_bienvenida || '¡Bienvenida a Daylin nails designer !';
 };
 
 /**
@@ -180,7 +180,7 @@ window.getMensajeConfirmacion = async function() {
  */
 window.getNtfyTopic = async function() {
     const config = await window.cargarConfiguracionNegocio();
-    return config?.ntfy_topic || 'dyd-nails';
+    return config?.ntfy_topic || 'daylin-nails-designer-';
 };
 
 /**
@@ -205,5 +205,5 @@ setTimeout(async () => {
     await window.cargarConfiguracionNegocio();
 }, 500);
 
-console.log('✅ config-negocio.js listo para DYD Nails');
+console.log('✅ config-negocio.js listo para Daylin nails designer ');
 console.log('🏷️  ID configurado:', NEGOCIO_ID_POR_DEFECTO);
