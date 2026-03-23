@@ -1,0 +1,22 @@
+{
+  "name": "DYD Nails",
+  "short_name": "DYD",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/dyd-nails/",
+  "scope": "/dyd-nails/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/dyd-nails/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/dyd-nails/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
